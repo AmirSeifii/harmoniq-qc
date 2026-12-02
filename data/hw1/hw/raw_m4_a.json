@@ -1,0 +1,3513 @@
+{
+  "job": "m4_a",
+  "pubs": [
+    {
+      "pub": "cal",
+      "shots": 128,
+      "requested_shots": 128,
+      "num_bits": 4,
+      "shape": [
+        32
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|-1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|-1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|-1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|-1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|-1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|-1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|0|0",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|0|1",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|0|2",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|0|3",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|0|4",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|0|5",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|-1|1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|-1|0",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|-1|1",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|-1|2",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|-1|3",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|-1|4",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|-1|5",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|0|0",
+      "shots": 77,
+      "requested_shots": 77,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|0|1",
+      "shots": 77,
+      "requested_shots": 77,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|0|2",
+      "shots": 77,
+      "requested_shots": 77,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|0|3",
+      "shots": 77,
+      "requested_shots": 77,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|0|4",
+      "shots": 77,
+      "requested_shots": 77,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|0|5",
+      "shots": 77,
+      "requested_shots": 77,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|1|0",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|1|1",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|1|2",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|1|3",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|1|4",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|0|1|5",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|-1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|-1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|-1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|-1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|-1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|-1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|0|0",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|0|1",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|0|2",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|0|3",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|0|4",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|0|5",
+      "shots": 10,
+      "requested_shots": 10,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|0|1|1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|-1|0",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|-1|1",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|-1|2",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|-1|3",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|-1|4",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|-1|5",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|0|0",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|0|1",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|0|2",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|0|3",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|0|4",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|0|5",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|1|0",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|1|1",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|1|2",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|1|3",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|1|4",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|-1|1|5",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|-1|0",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|-1|1",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|-1|2",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|-1|3",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|-1|4",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|-1|5",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|0|0",
+      "shots": 97,
+      "requested_shots": 97,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|0|1",
+      "shots": 97,
+      "requested_shots": 97,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|0|2",
+      "shots": 97,
+      "requested_shots": 97,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|0|3",
+      "shots": 97,
+      "requested_shots": 97,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|0|4",
+      "shots": 97,
+      "requested_shots": 97,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|0|5",
+      "shots": 97,
+      "requested_shots": 97,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|1|0",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|1|1",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|1|2",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|1|3",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|1|4",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|0|1|5",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|-1|0",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|-1|1",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|-1|2",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|-1|3",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|-1|4",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|-1|5",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|0|0",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|0|1",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|0|2",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|0|3",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|0|4",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|0|5",
+      "shots": 13,
+      "requested_shots": 13,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|1|0",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|1|1",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|1|2",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|1|3",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|1|4",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|1|1|1|5",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|-1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|-1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|-1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|-1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|-1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|-1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|0|0",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|0|1",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|0|2",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|0|3",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|0|4",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|0|5",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|-1|1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|-1|0",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|-1|1",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|-1|2",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|-1|3",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|-1|4",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|-1|5",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|0|0",
+      "shots": 16,
+      "requested_shots": 16,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|0|1",
+      "shots": 16,
+      "requested_shots": 16,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|0|2",
+      "shots": 16,
+      "requested_shots": 16,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|0|3",
+      "shots": 16,
+      "requested_shots": 16,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|0|4",
+      "shots": 16,
+      "requested_shots": 16,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|0|5",
+      "shots": 16,
+      "requested_shots": 16,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|1|0",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|1|1",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|1|2",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|1|3",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|1|4",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|0|1|5",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|-1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|-1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|-1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|-1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|-1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|-1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|0|0",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|0|1",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|0|2",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|0|3",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|0|4",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|0|5",
+      "shots": 2,
+      "requested_shots": 2,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|2|1|1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|-1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|-1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|-1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|-1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|-1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|-1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|0|0",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|0|1",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|0|2",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|0|3",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|0|4",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|0|5",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|-1|1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|-1|0",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|-1|1",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|-1|2",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|-1|3",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|-1|4",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|-1|5",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|0|0",
+      "shots": 26,
+      "requested_shots": 26,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|0|1",
+      "shots": 26,
+      "requested_shots": 26,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|0|2",
+      "shots": 26,
+      "requested_shots": 26,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|0|3",
+      "shots": 26,
+      "requested_shots": 26,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|0|4",
+      "shots": 26,
+      "requested_shots": 26,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|0|5",
+      "shots": 26,
+      "requested_shots": 26,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|1|0",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|1|1",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|1|2",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|1|3",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|1|4",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|0|1|5",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|-1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|-1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|-1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|-1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|-1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|-1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|0|0",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|0|1",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|0|2",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|0|3",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|0|4",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|0|5",
+      "shots": 4,
+      "requested_shots": 4,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|1|0",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|1|1",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|1|2",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|1|3",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|1|4",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    },
+    {
+      "pub": "m4_a|3|1|1|5",
+      "shots": 1,
+      "requested_shots": 1,
+      "num_bits": 4,
+      "shape": [
+        81
+      ],
+      "metadata": {
+        "circuit_metadata": {},
+        "compilation": {
+          "scheduler_timing": null,
+          "stretch_values": null
+        }
+      }
+    }
+  ],
+  "result_metadata": {
+    "execution": {
+      "execution_spans": "ExecutionSpans([DoubleSliceSpan(<start='2026-11-06 19:33:46', stop='2026-11-06 19:33:49', size=4096>), DoubleSliceSpan(<start='2026-11-06 19:33:53', stop='2026-11-06 19:34:06', size=47142>), DoubleSliceSpan(<start='2026-11-06 19:34:06', stop='2026-11-06 19:34:10', size=7776>), DoubleSliceSpan(<start='2026-11-06 19:34:10', stop='2026-11-06 19:34:21', size=37422>), DoubleSliceSpan(<start='2026-11-06 19:34:21', stop='2026-11-06 19:34:25', size=12636>), DoubleSliceSpan(<start='2026-11-06 19:35:35', stop='2026-11-06 19:35:43', size=19440>), DoubleSliceSpan(<start='2026-11-06 19:35:43', stop='2026-11-06 19:35:48', size=7776>), DoubleSliceSpan(<start='2026-11-06 19:35:50', stop='2026-11-06 19:35:59', size=25272>), DoubleSliceSpan(<start='2026-11-06 19:36:38', stop='2026-11-06 19:36:44', size=7776>), DoubleSliceSpan(<start='2026-11-06 19:36:50', stop='2026-11-06 19:36:59', size=5832>)])"
+    },
+    "version": 2
+  },
+  "job_id": "dbn2n044148s73907ja0",
+  "usage_seconds": 55,
+  "metrics": {
+    "caller": "qiskit_ibm_runtime~sampler.py",
+    "qiskit_version": "qiskit_ibm_runtime-0.51.0,qiskit-2.5.2*,qiskit_aer-0.17.2",
+    "timestamps": {
+      "created": "2026-11-06T19:33:20.45375Z",
+      "finished": "2026-11-06T19:37:00.986733Z",
+      "running": "2026-11-06T19:33:41.514842Z"
+    },
+    "usage": {
+      "qpu_charge_time_seconds": 55,
+      "value": 0.913469,
+      "unit": "resource_units",
+      "status": "complete",
+      "details": [
+        {
+          "value": 0.913469,
+          "unit": "resource_units",
+          "metric": {
+            "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+            "value": 55
+          }
+        }
+      ]
+    },
+    "circuits_execution_time_ns": 45672495104
+  },
+  "backend": "ibm_fez",
+  "fetched": "2026-11-06T19:40:22+00:00"
+}

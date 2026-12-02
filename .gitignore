@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# output written by hardware/run_bell.py
+hardware/last_job_id.txt
+
+# macOS
+.DS_Store
